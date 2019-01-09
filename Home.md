@@ -1,1 +1,1 @@
-Not in development anymore. There are some running ogar servers here [LennyAgar(Online](http://reroagr.000webhostapp.com/lennyagar/)
+Not in development anymore. There are some running ogar servers here [LennyAgar(Online)](http://reroagr.000webhostapp.com/lennyagar/)
